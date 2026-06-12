@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.llmops-pro/l402-search-mcp",
+  "description": "No-KYC web search for AI agents, paid per query in Lightning sats (L402). Holds no keys.",
+  "repository": {
+    "url": "https://github.com/llmops-pro/l402-search-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "l402-search-mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "description": "L402 search endpoint to consume (default: https://llmops-search.fly.dev)",
+          "isRequired": false,
+          "isSecret": false,
+          "name": "SEARCH_SERVICE_URL"
+        }
+      ]
+    }
+  ]
+}

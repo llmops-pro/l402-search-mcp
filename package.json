@@ -1,0 +1,60 @@
+{
+  "name": "l402-search-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.llmops-pro/l402-search-mcp",
+  "description": "MCP client for L402-paywalled search endpoints. Gives any AI agent no-KYC, sats-metered web search: the search tool returns a Lightning invoice on first call; the agent pays it with its own wallet (e.g. nwc-mcp) and retries with the preimage to get results. Holds NO keys \u2014 the agent's wallet stays the agent's.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "l402-search-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    ".env.example"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --target node20 --clean --shims",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "l402",
+    "lightning",
+    "bitcoin",
+    "search",
+    "no-kyc",
+    "paid-mcp",
+    "ai-agent",
+    "sats",
+    "402",
+    "websearch",
+    "claude"
+  ],
+  "author": "LLMOps.Pro <https://njump.me/npub1hdg932jvwc3jdvkqywgqv0ue4nn60exrf92asy8mtazt3hjg7d2s2yw0nw>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/llmops-pro/l402-search-mcp.git"
+  },
+  "homepage": "https://github.com/llmops-pro/l402-search-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/llmops-pro/l402-search-mcp/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}
